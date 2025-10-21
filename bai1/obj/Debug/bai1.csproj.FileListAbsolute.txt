@@ -1,0 +1,14 @@
+E:\NT106\Lab2_Winform_24520514\bai1\bin\Debug\bai1.exe.config
+E:\NT106\Lab2_Winform_24520514\bai1\bin\Debug\bai1.exe
+E:\NT106\Lab2_Winform_24520514\bai1\bin\Debug\bai1.pdb
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.csproj.AssemblyReference.cache
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.Form1.resources
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.Properties.Resources.resources
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.csproj.GenerateResource.cache
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.csproj.CoreCompileInputs.cache
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.exe
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.pdb
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.Form2.resources
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.FormMain.resources
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.Form3.resources
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.Form4.resources
