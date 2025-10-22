@@ -30,18 +30,18 @@
         {
             this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.panel2 = new System.Windows.Forms.Panel();
-            this.panel3 = new System.Windows.Forms.Panel();
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.panel5 = new System.Windows.Forms.Panel();
-            this.panel6 = new System.Windows.Forms.Panel();
-            this.panel7 = new System.Windows.Forms.Panel();
             this.button1 = new System.Windows.Forms.Button();
+            this.panel2 = new System.Windows.Forms.Panel();
             this.button2 = new System.Windows.Forms.Button();
+            this.panel3 = new System.Windows.Forms.Panel();
             this.button3 = new System.Windows.Forms.Button();
+            this.panel4 = new System.Windows.Forms.Panel();
             this.button4 = new System.Windows.Forms.Button();
+            this.panel5 = new System.Windows.Forms.Panel();
             this.button5 = new System.Windows.Forms.Button();
+            this.panel6 = new System.Windows.Forms.Panel();
             this.button6 = new System.Windows.Forms.Button();
+            this.panel7 = new System.Windows.Forms.Panel();
             this.button7 = new System.Windows.Forms.Button();
             this.tableLayoutPanel1.SuspendLayout();
             this.panel1.SuspendLayout();
@@ -87,60 +87,6 @@
             this.panel1.Size = new System.Drawing.Size(108, 435);
             this.panel1.TabIndex = 0;
             // 
-            // panel2
-            // 
-            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
-            this.panel2.Controls.Add(this.button2);
-            this.panel2.Location = new System.Drawing.Point(117, 3);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(108, 435);
-            this.panel2.TabIndex = 1;
-            // 
-            // panel3
-            // 
-            this.panel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-            this.panel3.Controls.Add(this.button3);
-            this.panel3.Location = new System.Drawing.Point(231, 3);
-            this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(108, 435);
-            this.panel3.TabIndex = 2;
-            // 
-            // panel4
-            // 
-            this.panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
-            this.panel4.Controls.Add(this.button4);
-            this.panel4.Location = new System.Drawing.Point(345, 3);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(108, 435);
-            this.panel4.TabIndex = 3;
-            // 
-            // panel5
-            // 
-            this.panel5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
-            this.panel5.Controls.Add(this.button5);
-            this.panel5.Location = new System.Drawing.Point(459, 3);
-            this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(108, 435);
-            this.panel5.TabIndex = 4;
-            // 
-            // panel6
-            // 
-            this.panel6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
-            this.panel6.Controls.Add(this.button6);
-            this.panel6.Location = new System.Drawing.Point(573, 3);
-            this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(108, 435);
-            this.panel6.TabIndex = 5;
-            // 
-            // panel7
-            // 
-            this.panel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
-            this.panel7.Controls.Add(this.button7);
-            this.panel7.Location = new System.Drawing.Point(687, 3);
-            this.panel7.Name = "panel7";
-            this.panel7.Size = new System.Drawing.Size(109, 435);
-            this.panel7.TabIndex = 6;
-            // 
             // button1
             // 
             this.button1.Location = new System.Drawing.Point(17, 205);
@@ -150,6 +96,15 @@
             this.button1.Text = "Bài 1";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
+            // 
+            // panel2
+            // 
+            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(224)))), ((int)(((byte)(192)))));
+            this.panel2.Controls.Add(this.button2);
+            this.panel2.Location = new System.Drawing.Point(117, 3);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(108, 435);
+            this.panel2.TabIndex = 1;
             // 
             // button2
             // 
@@ -161,6 +116,15 @@
             this.button2.UseVisualStyleBackColor = true;
             this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
+            // panel3
+            // 
+            this.panel3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.panel3.Controls.Add(this.button3);
+            this.panel3.Location = new System.Drawing.Point(231, 3);
+            this.panel3.Name = "panel3";
+            this.panel3.Size = new System.Drawing.Size(108, 435);
+            this.panel3.TabIndex = 2;
+            // 
             // button3
             // 
             this.button3.Location = new System.Drawing.Point(17, 205);
@@ -170,6 +134,15 @@
             this.button3.Text = "Bài 3";
             this.button3.UseVisualStyleBackColor = true;
             this.button3.Click += new System.EventHandler(this.button3_Click);
+            // 
+            // panel4
+            // 
+            this.panel4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(192)))));
+            this.panel4.Controls.Add(this.button4);
+            this.panel4.Location = new System.Drawing.Point(345, 3);
+            this.panel4.Name = "panel4";
+            this.panel4.Size = new System.Drawing.Size(108, 435);
+            this.panel4.TabIndex = 3;
             // 
             // button4
             // 
@@ -181,6 +154,15 @@
             this.button4.UseVisualStyleBackColor = true;
             this.button4.Click += new System.EventHandler(this.button4_Click);
             // 
+            // panel5
+            // 
+            this.panel5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.panel5.Controls.Add(this.button5);
+            this.panel5.Location = new System.Drawing.Point(459, 3);
+            this.panel5.Name = "panel5";
+            this.panel5.Size = new System.Drawing.Size(108, 435);
+            this.panel5.TabIndex = 4;
+            // 
             // button5
             // 
             this.button5.Location = new System.Drawing.Point(17, 205);
@@ -189,6 +171,16 @@
             this.button5.TabIndex = 0;
             this.button5.Text = "Bài 5";
             this.button5.UseVisualStyleBackColor = true;
+            this.button5.Click += new System.EventHandler(this.button5_Click);
+            // 
+            // panel6
+            // 
+            this.panel6.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
+            this.panel6.Controls.Add(this.button6);
+            this.panel6.Location = new System.Drawing.Point(573, 3);
+            this.panel6.Name = "panel6";
+            this.panel6.Size = new System.Drawing.Size(108, 435);
+            this.panel6.TabIndex = 5;
             // 
             // button6
             // 
@@ -199,6 +191,15 @@
             this.button6.Text = "Bài 6";
             this.button6.UseVisualStyleBackColor = true;
             // 
+            // panel7
+            // 
+            this.panel7.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(255)))));
+            this.panel7.Controls.Add(this.button7);
+            this.panel7.Location = new System.Drawing.Point(687, 3);
+            this.panel7.Name = "panel7";
+            this.panel7.Size = new System.Drawing.Size(109, 435);
+            this.panel7.TabIndex = 6;
+            // 
             // button7
             // 
             this.button7.Location = new System.Drawing.Point(17, 205);
@@ -207,6 +208,7 @@
             this.button7.TabIndex = 0;
             this.button7.Text = "Bài 7";
             this.button7.UseVisualStyleBackColor = true;
+            this.button7.Click += new System.EventHandler(this.button7_Click);
             // 
             // FormMain
             // 

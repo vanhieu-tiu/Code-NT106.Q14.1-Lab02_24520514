@@ -12,3 +12,5 @@ E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.Form2.resources
 E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.FormMain.resources
 E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.Form3.resources
 E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.Form4.resources
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.Form7.resources
+E:\NT106\Lab2_Winform_24520514\bai1\obj\Debug\bai1.Form5.resources

@@ -40,5 +40,17 @@ namespace bai1
             Form4 f = new Form4();
             f.ShowDialog();
         }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+            Form7 f = new Form7();
+            f.ShowDialog();
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            Form5 f = new Form5();
+            f.ShowDialog();
+        }
     }
 }
